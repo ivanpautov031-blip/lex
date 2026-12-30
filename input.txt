@@ -1,0 +1,11 @@
+int main() {
+    int a, b, c, y, z;
+    a = 2;
+    b = 7;
+    c = 1;
+    for (z = a; z < b; z + c) {
+    	b = b - 1;
+	y = y - 3;
+}
+    return y;
+}
